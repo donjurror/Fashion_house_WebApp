@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Aurelia Atelier contemporary African fashion house">
+<title>DOM Structure | Aurelia Atelier</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar"><nav class="nav"><a class="brand" href="index.html">AURELIA ATELIER</a><div class="nav-links"><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="trustees.html">Board of Trustees</a><a href="appointments.html">Inquiries & Appointments</a><a href="events.html">Upcoming Events</a><a href="dom.html">DOM Structure</a></div></nav></header>
+<div class="marquee"><marquee>UPCOMING: LAGOS PRIVATE PREVIEW — 18 OCTOBER 2026 • PRIVATE FITTINGS AVAILABLE • NEW CAPSULE COLLECTION</marquee></div>
+<main class="container"><p class="eyebrow">Technical Documentation</p><h1 class="section-title">Document Object Model</h1><p>The DOM represents an HTML document as a tree of nodes. The simplified structure of this website is:</p>
+<pre class="dom">&lt;html&gt;
+├── &lt;head&gt;
+│   ├── &lt;meta charset&gt;
+│   ├── &lt;meta viewport&gt;
+│   ├── &lt;title&gt;
+│   └── &lt;link href="css/style.css"&gt;
+└── &lt;body&gt;
+    ├── &lt;header class="topbar"&gt;
+    │   └── &lt;nav&gt;
+    │       ├── &lt;a class="brand"&gt;
+    │       └── &lt;div class="nav-links"&gt;
+    ├── &lt;div class="marquee"&gt;
+    │   └── &lt;marquee&gt;
+    ├── &lt;main&gt;
+    │   └── page-specific content
+    ├── &lt;footer&gt;
+    └── &lt;script src="js/script.js"&gt;
+&lt;/html&gt;</pre>
+<p class="notice"><strong>JavaScript DOM usage:</strong> the script selects navigation links, product cards, forms, countdown elements and the copyright-year element using DOM methods such as <code>querySelector</code> and <code>querySelectorAll</code>.</p></main>
+<footer><strong>AURELIA ATELIER</strong><p class="small">Contemporary African Luxury • Academic Project • © <span id="year"></span></p></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
